@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Chinchumari Vanaja 👋
 
-<!--
-**vanajachinchumari-ship-it/vanajachinchumari-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech (Computer Science) student | Aspiring Data Analyst**
 
-Here are some ideas to get you started:
+I'm passionate about data and technology, and I'm building my skills in analytical, technical, and problem-solving work for data-driven decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Computer Science engineering, Siddhartha Institute of Engineering and Technology
+- 📊 Goal: Data Analyst
+- 🐍 Python | 🗄️ SQL | 📈 pandas, data cleaning & exploratory analysis
+- 🔗 LinkedIn: https://www.linkedin.com/in/chinchumari-vanaja
+
+## 🛠️ Skills
+
+- **Languages:** Python, SQL
+- **Data analysis:** pandas, data cleaning, exploratory data analysis (EDA)
+- **Visualisation:** matplotlib, seaborn
+- **Currently building:** dashboards and storytelling with data
+
+## 🏆 **Certifications & Training**
+
+- SAP Analytics Cloud
+- SAP ABAP on BTP
+- AI & Machine Learning
+
+## 📌 Featured Project
+
+### Bank Customer Churn Prediction
+
+Machine Learning project to predict bank customer churn using Random Forest — **86.5% accuracy**.
+
+- Models compared: Logistic Regression, Decision Tree, Random Forest
+- Workflow: data cleaning, EDA, feature engineering, model training & evaluation, feature importance
+- **Repo:** https://github.com/vanajachinchumari-ship-it/Bank-Customer-Churn-Prediction
+
+## 🌱 What I'm working on next
+
+### Customer Churn Analysis in Python — in progress
+
+Telco Customer Churn dataset — 7,043 customers, about 26.5% churned.
+
+- Cleaning the data with pandas, including fixing `TotalCharges` read as text
+- Exploring churn by contract type, tenure, payment method, and internet service
+- Next: visualise who churns and why, and write retention recommendations
+
+**Dataset:** https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
+## 🌱 What I'm learning next
+
+- Advanced SQL — joins, window functions, CTEs
+- Power BI dashboards
+- Turning analysis into clear business recommendations
+
+## 🤝 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/chinchumari-vanaja
