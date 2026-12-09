@@ -22,7 +22,7 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 - SAP ABAP on BTP
 - AI & Machine Learning
 
-## 📌 Featured Project
+## 📌 Featured Projects
 
 ### Bank Customer Churn Prediction
 
@@ -32,18 +32,16 @@ Machine Learning project to predict bank customer churn using Random Forest — 
 - Workflow: data cleaning, EDA, feature engineering, model training & evaluation, feature importance
 - **Repo:** https://github.com/vanajachinchumari-ship-it/Bank-Customer-Churn-Prediction
 
-## 🌱 What I'm working on next
+### Telco Customer Churn Analysis
 
-### Customer Churn Analysis in Python — analysis done, repo coming soon
-
-Telco Customer Churn dataset — 7,043 customers, 26.6% churned.
+Exploratory analysis of Telco customer churn in Python — 7,043 customers, 26.6% churned.
 
 - Cleaned the data with pandas, including fixing `TotalCharges` read as text
 - Month-to-month customers churn at 42.7%, vs 11.3% on one-year and 2.8% on two-year contracts
 - Fibre optic churns at 41.9% vs 19.0% for DSL; electronic-check payers at 45.3% vs 15.3% for credit card
-- Wrote retention recommendations from the findings — next: publish the repo here on GitHub
-
-**Dataset:** https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+- Wrote retention recommendations from the findings
+- **Repo:** https://github.com/vanajachinchumari-ship-it/Telco-Customer-Churn-Analysis
+- **Dataset:** https://www.kaggle.com/datasets/blastchar/telco-customer-churn
 
 ## 🌱 What I'm learning next
 
