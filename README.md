@@ -30,6 +30,7 @@ Machine Learning project to predict bank customer churn using Random Forest — 
 
 - Models compared: Logistic Regression, Decision Tree, Random Forest
 - Workflow: data cleaning, EDA, feature engineering, model training & evaluation, feature importance
+- **What the model found:** age (0.2216), number of products held (0.1308) and balance (0.1201) are the strongest signals for churn
 - **Repo:** https://github.com/vanajachinchumari-ship-it/Bank-Customer-Churn-Prediction
 
 ### Telco Customer Churn Analysis
