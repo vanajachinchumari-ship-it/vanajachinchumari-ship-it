@@ -8,7 +8,7 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 - 📍 Based in Hyderabad, Telangana
 - 📊 Goal: Data Analyst
 - 🐍 Python | 🗄️ SQL | 📈 pandas, data cleaning & exploratory analysis
-- 🔗 LinkedIn: https://www.linkedin.com/in/chinchumari-vanaja
+- 🔗 LinkedIn: https://www.linkedin.com/in/chinchumari-vanaja-1a774834a
 
 ## 🛠️ Skills
 
@@ -53,4 +53,4 @@ Exploratory analysis of Telco customer churn in Python — 7,043 customers, 26.6
 
 ## 🤝 Connect with me
 
-- LinkedIn: https://www.linkedin.com/in/chinchumari-vanaja
+- LinkedIn: https://www.linkedin.com/in/chinchumari-vanaja-1a774834a
