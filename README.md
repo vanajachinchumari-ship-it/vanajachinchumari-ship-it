@@ -12,9 +12,11 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 
 ## 🛠️ Skills
 
-- **Languages:** Python, SQL
-- **Data analysis:** pandas, data cleaning, exploratory data analysis (EDA)
-- **Visualisation:** matplotlib, seaborn
+- **Languages:** Python, SQL (MySQL)
+- **Data analysis:** pandas, NumPy, Excel, data cleaning, exploratory data analysis (EDA)
+- **Visualisation & dashboards:** matplotlib, seaborn, Power BI
+- **Machine learning:** scikit-learn, TensorFlow
+- **Tools:** Jupyter Notebook, Git & GitHub
 - **Currently building:** dashboards and storytelling with data
 
 ## 🏆 **Certifications & Training**
