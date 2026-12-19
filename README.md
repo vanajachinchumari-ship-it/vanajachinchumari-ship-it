@@ -21,6 +21,10 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 
 ## 🏆 **Certifications & Training**
 
+- Data Analytics — Unstop
+- Python Programming
+- SQL
+- Power BI & Excel
 - SAP Analytics Cloud
 - SAP ABAP on BTP
 - AI & Machine Learning
