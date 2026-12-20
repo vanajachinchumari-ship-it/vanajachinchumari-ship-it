@@ -51,6 +51,10 @@ Exploratory analysis of Telco customer churn in Python — 7,043 customers, 26.6
 - **Repo:** https://github.com/vanajachinchumari-ship-it/Telco-Customer-Churn-Analysis
 - **Dataset:** https://www.kaggle.com/datasets/blastchar/telco-customer-churn
 
+### Deepfake Face Detection
+
+Deep learning project to detect deepfake faces, built with TensorFlow and OpenCV using CNN and LSTM models.
+
 ## 🌱 What I'm learning next
 
 - Advanced SQL — joins, window functions, CTEs
