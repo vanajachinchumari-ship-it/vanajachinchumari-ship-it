@@ -4,7 +4,7 @@
 
 I'm passionate about data and technology, and I'm building my skills in analytical, technical, and problem-solving work for data-driven decision-making.
 
-- 🎓 B.Tech in Computer Science engineering, Siddhartha Institute of Engineering and Technology
+- 🎓 B.Tech in Computer Science engineering (batch 2023–2027, CGPA 8.98/10), Siddhartha Institute of Engineering and Technology
 - 📍 Based in Hyderabad, Telangana
 - 📊 Goal: Data Analyst
 - 🐍 Python | 🗄️ SQL | 📈 pandas, data cleaning & exploratory analysis
