@@ -57,8 +57,10 @@ Deep learning project to detect deepfake faces, built with TensorFlow and OpenCV
 
 ## 🌱 What I'm learning next
 
+- Advanced Excel — formulas, PivotTables and dashboards
+- Power BI — data modelling, DAX and dashboards
 - Advanced SQL — joins, window functions, CTEs
-- Power BI dashboards
+- Advanced AI tools for data analysis workflows
 - Turning analysis into clear business recommendations
 
 ## 🤝 Connect with me
