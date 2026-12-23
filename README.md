@@ -7,6 +7,7 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 - 🎓 B.Tech in Computer Science engineering (batch 2023–2027, CGPA 8.98/10), Siddhartha Institute of Engineering and Technology
 - 📍 Based in Hyderabad, Telangana
 - 📊 Goal: Data Analyst
+- 💼 Currently open to Data Analyst / Business Analyst internships and fresher roles — Hyderabad, Bengaluru, Pune, Chennai or remote (India)
 - 🐍 Python | 🗄️ SQL | 📈 pandas, data cleaning & exploratory analysis
 - 🔗 LinkedIn: https://www.linkedin.com/in/chinchumari-vanaja-1a774834a
 
