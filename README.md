@@ -32,7 +32,7 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 
 ## 📌 Featured Projects
 
-### Bank Customer Churn Prediction
+### [Bank Customer Churn Prediction](https://github.com/vanajachinchumari-ship-it/Bank-Customer-Churn-Prediction)
 
 Machine Learning project to predict bank customer churn using Random Forest — **86.5% accuracy**.
 
@@ -41,7 +41,7 @@ Machine Learning project to predict bank customer churn using Random Forest — 
 - **What the model found:** age (0.2216), number of products held (0.1308) and balance (0.1201) are the strongest signals for churn
 - **Repo:** https://github.com/vanajachinchumari-ship-it/Bank-Customer-Churn-Prediction
 
-### Telco Customer Churn Analysis
+### [Telco Customer Churn Analysis](https://github.com/vanajachinchumari-ship-it/Telco-Customer-Churn-Analysis)
 
 Exploratory analysis of Telco customer churn in Python — 7,043 customers, 26.6% churned.
 
