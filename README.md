@@ -36,6 +36,7 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 
 Machine Learning project to predict bank customer churn using Random Forest — **86.5% accuracy**.
 
+- **Tools:** Python, pandas, NumPy, matplotlib, scikit-learn, Jupyter Notebook
 - Models compared: Logistic Regression, Decision Tree, Random Forest
 - Workflow: data cleaning, EDA, feature engineering, model training & evaluation, feature importance
 - **What the model found:** age (0.2216), number of products held (0.1308) and balance (0.1201) are the strongest signals for churn
@@ -45,6 +46,7 @@ Machine Learning project to predict bank customer churn using Random Forest — 
 
 Exploratory analysis of Telco customer churn in Python — 7,043 customers, 26.6% churned.
 
+- **Tools:** Python, pandas, NumPy, matplotlib, seaborn, Jupyter Notebook
 - Cleaned the data with pandas, including fixing `TotalCharges` read as text
 - Month-to-month customers churn at 42.7%, vs 11.3% on one-year and 2.8% on two-year contracts
 - Fibre optic churns at 41.9% vs 19.0% for DSL; electronic-check payers at 45.3% vs 15.3% for credit card
@@ -55,6 +57,8 @@ Exploratory analysis of Telco customer churn in Python — 7,043 customers, 26.6
 ### Deepfake Face Detection
 
 Deep learning project to detect deepfake faces, built with TensorFlow and OpenCV using CNN and LSTM models.
+
+- **Tools:** TensorFlow, OpenCV (CNN, LSTM)
 
 ## 🌱 What I'm learning next
 
