@@ -30,6 +30,13 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 - SAP ABAP on BTP
 - AI & Machine Learning
 
+## 💼 Internship Experience
+
+### Data Analytics Winter Intern — YuvaIntern (Remote)
+*December 2026 – January 2027*
+
+- 4-week data analytics programme covering data cleaning, analysis with Excel formulas, data visualisation and insights reporting
+
 ## 📌 Featured Projects
 
 ### [Bank Customer Churn Prediction](https://github.com/vanajachinchumari-ship-it/Bank-Customer-Churn-Prediction)
