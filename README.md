@@ -1,6 +1,6 @@
 # Hi, I'm Chinchumari Vanaja 👋
 
-**B.Tech (Computer Science) student | Aspiring Data Analyst**
+**Final-year B.Tech (Computer Science) student | Aspiring Data Analyst**
 
 I'm passionate about data and technology, and I'm building my skills in analytical, technical, and problem-solving work for data-driven decision-making.
 
