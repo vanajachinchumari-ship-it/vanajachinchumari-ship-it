@@ -37,6 +37,11 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 
 - 4-week data analytics programme covering data cleaning, analysis with Excel formulas, data visualisation and insights reporting
 
+### Data Analytics Virtual Intern — EdVyro (Remote)
+*December 2026 – January 2027*
+
+- Project-based virtual internship, including a business KPI dashboard for customer churn analysis
+
 ## 📌 Featured Projects
 
 ### [Bank Customer Churn Prediction](https://github.com/vanajachinchumari-ship-it/Bank-Customer-Churn-Prediction)
