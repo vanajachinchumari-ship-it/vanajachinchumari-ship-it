@@ -36,6 +36,7 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 *December 2026 – January 2027*
 
 - 4-week data analytics programme covering data cleaning, analysis with Excel formulas, data visualisation and insights reporting
+- All four weekly deliverables completed and submitted for evaluation
 
 ### Data Analytics Virtual Intern — EdVyro (Remote)
 *December 2026 – January 2027*
