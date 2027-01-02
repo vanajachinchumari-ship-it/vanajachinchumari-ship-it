@@ -42,6 +42,7 @@ I'm passionate about data and technology, and I'm building my skills in analytic
 *December 2026 – January 2027*
 
 - Project-based virtual internship, including a business KPI dashboard for customer churn analysis
+- All three project tasks completed and submitted
 
 ## 📌 Featured Projects
 
